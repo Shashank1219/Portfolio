@@ -7,7 +7,7 @@
 
 A modern, responsive portfolio website built with **React** and **Vite**. This project showcases my work as a Data Analyst/Engineer and Web APP Developer with a focus on clean UI/UX and smooth animations.
 
-🚀 **[Live Demo Link]()**
+🚀 **[Live Demo Link](https://shashank-prakash.vercel.app/)**
 
 ## ✨ Features
 - **Modern UI:** Built with Tailwind CSS and Glassmorphism principles.
@@ -25,7 +25,7 @@ A modern, responsive portfolio website built with **React** and **Vite**. This p
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Shashank1219/[your-repo].git
+   git clone https://github.com/Shashank1219/Portfolio.git
 
 📬 Contact
     LinkedIn: https://www.linkedin.com/in/shashank-prakash/
