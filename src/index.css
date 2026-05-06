@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Default = dark theme, until .theme-light overrides */
+#root {
+  isolation: isolate;
+  min-height: 100dvh;
+  background: var(--gradient-bg);
+  color: var(--color-text);
+  transition:
+    background 500ms ease,
+    color 500ms ease;
+
+  --gradient-bg: linear-gradient(
+    90deg,
+    hsla(248, 21%, 15%, 1) 0%,
+    hsla(250, 17%, 28%, 1) 100%
+  );
+  --color-text: #fbe094;
+  --color-text-accent: #fff3c4;
+  --color-text-muted: color-mix(in srgb, var(--color-text) 72%, #ffffff 28%);
+  --color-surface: hsla(248, 18%, 12%, 0.55);
+  --color-surface-elevated: hsla(250, 16%, 22%, 0.45);
+  --color-border: color-mix(in srgb, var(--color-text) 18%, transparent);
+  --color-border-strong: color-mix(in srgb, var(--color-text) 28%, transparent);
+  --color-glow: color-mix(in srgb, var(--color-text-accent) 45%, transparent);
+  --color-input-bg: hsla(248, 21%, 10%, 0.65);
+  --color-button-primary: hsla(43, 78%, 52%, 1);
+  --color-button-primary-text: hsla(248, 21%, 15%, 1);
+  --color-danger: #fb7185;
+  --color-success: #86efac;
+  --color-segment-empty: color-mix(in srgb, var(--color-text) 12%, transparent);
+  --color-segment-fill: color-mix(in srgb, var(--color-text-accent) 85%, #1e1b4b 15%);
+}
+
+#root.theme-light {
+  --gradient-bg: linear-gradient(
+    90deg,
+    hsla(43, 43%, 92%, 1) 0%,
+    hsla(44, 97%, 87%, 1) 100%
+  );
+  --color-text: #141414;
+  --color-text-accent: #3a3a3a;
+  --color-text-muted: color-mix(in srgb, var(--color-text) 55%, #ffffff 45%);
+  --color-surface: hsla(43, 35%, 98%, 0.72);
+  --color-surface-elevated: hsla(44, 60%, 94%, 0.85);
+  --color-border: color-mix(in srgb, var(--color-text) 12%, transparent);
+  --color-border-strong: color-mix(in srgb, var(--color-text) 22%, transparent);
+  --color-glow: color-mix(in srgb, var(--color-text) 18%, transparent);
+  --color-input-bg: hsla(43, 40%, 96%, 0.95);
+  --color-button-primary: hsla(248, 35%, 32%, 1);
+  --color-button-primary-text: #fff8e7;
+  --color-danger: #be123c;
+  --color-success: #15803d;
+  --color-segment-empty: color-mix(in srgb, var(--color-text) 10%, #ffffff 90%);
+  --color-segment-fill: color-mix(in srgb, var(--color-text) 55%, #ffffff 45%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: transparent;
+}
+
+body.cursor-none,
+body.cursor-none button,
+body.cursor-none a {
+  cursor: none !important;
+}
