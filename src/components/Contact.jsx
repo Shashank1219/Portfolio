@@ -46,8 +46,8 @@ export function Contact() {
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         {
-          from_name: values.name,
-          from_email: values.email,
+          name: values.name,
+          email: values.email,
           message: values.message,
         },
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY
