@@ -4,6 +4,7 @@ import { Copy, Mail } from 'lucide-react'
 import toast from 'react-hot-toast'
 import { siteMeta, social, socialCopyValues } from '../constants/data'
 import { BrandGithub, BrandLinkedin } from './BrandIcons'
+import emailjs from '@emailjs/browser'
 import { ParallaxSection } from './ParallaxSection'
 import { useI18n } from '../hooks/useI18n'
 
@@ -14,6 +15,7 @@ export function Contact() {
   const [values, setValues] = useState({ name: '', email: '', message: '' })
   const [touched, setTouched] = useState({})
   const [submitted, setSubmitted] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   const errors = useMemo(() => {
     const next = {}
@@ -33,11 +35,33 @@ export function Contact() {
     emailRegex.test(values.email.trim()) &&
     values.message.trim().length >= 8
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault()
     setTouched({ name: true, email: true, message: true })
     if (!emailRegex.test(values.email.trim()) || values.message.trim().length < 8 || !values.name.trim()) return
-    setSubmitted(true)
+
+    setIsSubmitting(true)
+    try {
+      await emailjs.send(
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        {
+          from_name: values.name,
+          from_email: values.email,
+          message: values.message,
+        },
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+      )
+      setSubmitted(true)
+      toast.success(t('toast.sent') || 'Message sent successfully!')
+      setValues({ name: '', email: '', message: '' })
+      setTouched({})
+    } catch (error) {
+      console.error('EmailJS Error:', error)
+      toast.error(t('toast.sendFailed') || 'Failed to send message. Please try again.')
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   async function copyText(value) {
@@ -182,7 +206,7 @@ export function Contact() {
             </div>
             <button
               type="submit"
-              disabled={!isValid}
+              disabled={!isValid || isSubmitting}
               className="mt-2 inline-flex justify-center rounded-xl px-6 py-3 text-sm font-semibold shadow-lg transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-45"
               style={{
                 backgroundColor: 'var(--color-button-primary)',
@@ -191,7 +215,7 @@ export function Contact() {
               }}
               aria-label={t('contact.send')}
             >
-              {t('contact.send')}
+              {isSubmitting ? (t('contact.sending') || 'Sending...') : t('contact.send')}
             </button>
             {submitted ? (
               <p className="text-sm" style={{ color: 'var(--color-success)' }} role="status">

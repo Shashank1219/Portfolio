@@ -4,9 +4,11 @@ import { projects } from '../constants/data'
 import { BrandGithub } from './BrandIcons'
 import { ParallaxSection } from './ParallaxSection'
 import { useI18n } from '../hooks/useI18n'
+import { useTheme } from '../hooks/useTheme'
 
 export function Projects() {
   const { t } = useI18n()
+  const { isDark } = useTheme()
 
   return (
     <ParallaxSection id="projects" className="scroll-mt-24 py-20">
@@ -52,12 +54,15 @@ export function Projects() {
                 /> */}
                 <div className="relative aspect-video w-full overflow-hidden bg-black/10">
                   {project.image ? (
-                    <img
-                      src={project.image}
-                      alt={imageAlt || title}
-                      className="h-full w-full object-cover"
-                      loading="lazy"
-                    />
+                    <>
+                      <img
+                        src={project.image}
+                        alt={imageAlt || title}
+                        className="h-full w-full object-cover"
+                        loading="lazy"
+                      />
+                      {isDark && <div className="absolute inset-0 bg-black/10 pointer-events-none" aria-hidden="true" />}
+                    </>
                   ) : (
                     <div
                       className="h-full w-full"

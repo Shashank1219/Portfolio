@@ -211,7 +211,7 @@ const en = {
     email: 'Email',
     message: 'Message',
     send: 'Send message',
-    thanks: 'Thanks — your message is ready to send. Wire this form to your API or email service.',
+    thanks: 'Thanks — Your message has been sent successfully!',
     emailLabel: 'Email',
     linkedin: 'LinkedIn',
     github: 'GitHub',
@@ -444,7 +444,7 @@ const de = {
     message: 'Nachricht',
     send: 'Nachricht senden',
     thanks:
-      'Danke — die Nachricht ist vorbereitet. Formular noch mit Backend oder E-Mail-Service verbinden.',
+      'Danke — Ihre Nachricht wurde erfolgreich gesendet!',
     github: 'GitHub',
     linkedin: 'LinkedIn',
     emailLabel: 'E-Mail',
