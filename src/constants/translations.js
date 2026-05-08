@@ -211,6 +211,7 @@ const en = {
     email: 'Email',
     message: 'Message',
     send: 'Send message',
+    sending: 'Sending...',
     thanks: 'Thanks — Your message has been sent successfully!',
     emailLabel: 'Email',
     linkedin: 'LinkedIn',
@@ -229,6 +230,8 @@ const en = {
   toast: {
     copied: 'Text copied to clipboard',
     copyFailed: 'Could not copy',
+    sent: 'Message successfully sent!',
+    sendFailed: 'Failed to send message. Please try again.',
   },
 }
 
@@ -443,6 +446,7 @@ const de = {
     email: 'E-Mail',
     message: 'Nachricht',
     send: 'Nachricht senden',
+    sending: 'Wird gesendet...',
     thanks:
       'Danke — Ihre Nachricht wurde erfolgreich gesendet!',
     github: 'GitHub',
@@ -462,6 +466,8 @@ const de = {
   toast: {
     copied: 'In die Zwischenablage kopiert',
     copyFailed: 'Kopieren fehlgeschlagen',
+    sent: 'Nachricht erfolgreich gesendet!',
+    sendFailed: 'Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut.',
   },
 }
 
