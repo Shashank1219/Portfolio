@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import { ParallaxSection } from './ParallaxSection'
-import profileImg from '../assets/profile.jpg'
+import profileImg from '../assets/profile.png'
 import { siteMeta } from '../constants/data'
 import { useI18n } from '../hooks/useI18n'
 import { useNarrowViewport } from '../hooks/useNarrowViewport'

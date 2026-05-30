@@ -120,6 +120,13 @@ const en = {
         tags: ['Java', 'HTML', 'CSS', 'JavaScript', 'JDBC', 'MySQL'],
         imageAlt: 'CMS (Content Management System) for Boutique project preview',
       },
+      p4: {
+        title: 'Gamepulse Analytics',
+        description:
+          'End-to-end analytics platform: ingest raw data from AWS S3 into Databricks as Delta tables, model curated marts with dbt (including data tests), and visualize KPIs in Power BI.',
+        tags: ['AWS S3', 'Databricks', 'Delta Lake', 'dbt', 'Power BI', 'Python'],
+        imageAlt: 'Gamepulse Analytics project preview',
+      },
     },
   },
   skills: {
@@ -354,6 +361,13 @@ const de = {
         description: 'CMS (Content-Management-System) für Boutiquen ist ein Werkzeug, das Ihnen hilft, Ihre Boutique-Inhalte und Produkte zu verwalten.',
         tags: ['Java', 'HTML', 'CSS', 'JavaScript', 'JDBC', 'MySQL'],
         imageAlt: 'Vorschau CMS',
+      },
+      p4: {
+        title: 'Gamepulse Analytics',
+        description:
+          'End-to-End-Analytics-Plattform: Rohdaten aus AWS S3 nach Databricks laden und als Delta-Tabellen speichern, kuratierte Marts mit dbt modellieren (inkl. Tests) und KPIs in Power BI visualisieren.',
+        tags: ['AWS S3', 'Databricks', 'Delta Lake', 'dbt', 'Power BI', 'Python'],
+        imageAlt: 'Vorschau Gamepulse Analytics',
       },
     },
   },

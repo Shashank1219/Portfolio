@@ -6,6 +6,7 @@
 import imgP1 from '../assets/projects/imgP1.png'
 import imgP2 from '../assets/projects/imgP2.png'
 import imgP3 from '../assets/projects/imgP3.png'
+import imgP4 from '../assets/projects/imgP4.png'
 
 export const siteMeta = {
   fullName: 'Shashank Prakash',
@@ -30,7 +31,7 @@ export const socialCopyValues = {
 export const projects = [
   {
     id: 'p1',
-    githubUrl: '',
+    githubUrl: 'https://github.com/Shashank1219/resume-builder',
     externalUrl: '',
     image: imgP1,
   },
@@ -42,9 +43,15 @@ export const projects = [
   },
   {
     id: 'p3',
-    githubUrl: '',
+    githubUrl: 'https://github.com/Shashank1219/CMS',
     externalUrl: '',
     image: imgP3,
+  },
+  {
+    id: 'p4',
+    githubUrl: 'https://github.com/Shashank1219/gamepulse-analytics',
+    externalUrl: '',
+    image: imgP4,
   },
 ]
 
