@@ -30,7 +30,7 @@ const en = {
     title: 'About',
     bio: [
       "I am a Data & Analytics professional with over three years of experience bridging the gap between complex engineering and actionable business strategy. My expertise lies in architecting scalable ETL pipelines and high-performance BI solutions using tools like SQL, dbt, Snowflake, and Power BI.",
-      'From driving an $80M retention increase through advanced Churn Analysis at Lowe\'s to helping global clients automate 60% of their manual workflows via Python and Selenium, I specialize in turning raw data into measurable growth.',
+      'From driving an $80M retention increase through advanced Churn Analysis to helping global clients automate 60% of their manual workflows via Python and Selenium, I specialize in turning raw data into measurable growth.',
       "Currently based in Berlin, holding a Master's in Data Science, I combine technical rigor with a product-driven mindset ensuring that every dashboard and pipeline I build serves a clear, real-world purpose.",
     ],
     education: [
@@ -67,7 +67,7 @@ const en = {
         role: 'Data Analyst',
         date: 'August 2019 — September 2022',
         bullets: [
-          'Engineered scalable ETL pipelines for datasets exceeding 1 million rows using dbt and PySpark, utilizing Airflow and Azure Data Factory to automate workflows and maintain high data integrity.',
+          'Engineered scalable ETL pipelines for datasets exceeding 100 million rows using dbt and PySpark, utilizing Airflow and Azure Data Factory to automate workflows and maintain high data integrity.',
           'Increased reporting speed by 40% through advanced SQL query optimization and efficient data modeling (DAX/MDX) for global Power BI, and Looker dashboards.',
           'Automated manual business processes using Python (Selenium), Power Automate, and UiPath, which reduced manual operational workloads by 60%.',
           'Architected cloud workflows on BigQuery and Snowflake, ensuring rigorous data governance and validation for stakeholder-driven BI delivery.',
@@ -83,16 +83,6 @@ const en = {
           'Developed responsive front-end applications using JavaScript and React, ensuring high-quality user interfaces and seamless integration with backend services.',
           'Owned the full project lifecycle, translating complex business requirements into Functional Requirement Documents (FRD) and technical specifications.',
           'Conducted User Acceptance Testing (UAT) and A/B testing to validate product features, resulting in improved customer satisfaction and smooth vendor onboarding.',
-        ],
-      },
-      {
-        company: 'Tropical Islands Hospitality GmbH | Holiday Inn Berlin West | Ibis Styles',
-        role: 'Front Office Agent',
-        date: 'October 2024 — March 2026',
-        bullets: [
-          'Managed high-volume operations and stakeholder communication for over 1,000 international guests daily, ensuring seamless service delivery and conflict resolution.',
-          'Managed daily workflows in a high intensity environment by creating various reports and performing daily auditing using PMS software (MEWS, Opera).',
-          'Effectively utilized and improved German Language skills within a professional German-speaking workplace.',
         ],
       },
     ],
@@ -127,6 +117,13 @@ const en = {
         tags: ['AWS S3', 'Databricks', 'Delta Lake', 'dbt', 'Power BI', 'Python'],
         imageAlt: 'Gamepulse Analytics project preview',
       },
+      p5: {
+        title: 'PickAPill',
+        description:
+          'PickAPill is a local-first Android app that helps you track multiple medication courses, manage dosing schedules, and stay on top of adherence entirely offline, with no account or cloud sync required.',
+        tags: ['React Native', 'TypeScript', 'Zustand', 'MMKV', 'Notifee', 'react-native-svg', 'react-native-paper', 'react-native-vector-icons'],
+        imageAlt: 'PickA-Pill project preview',
+      },
     },
   },
   skills: {
@@ -154,6 +151,8 @@ const en = {
       statistics: 'Statistics',
       mssql_wh: 'Microsoft SQL Server',
       snowflake: 'Snowflake',
+      databricks: 'Databricks',
+      delta_lake: 'Delta Lake',
       bigquery: 'BigQuery',
       dbt: 'dbt',
       pyspark: 'Apache PySpark',
@@ -273,7 +272,7 @@ const de = {
     title: 'Über mich',
     bio: [
       'Ich bin ein Data-&-Analytics-Profi mit über drei Jahren Erfahrung zwischen komplexer Datenarchitektur und messbarer Business-Wirkung. Mein Fokus: skalierbare ETL-Pipelines und leistungsstarke BI-Lösungen mit SQL, dbt, Snowflake und Power BI.',
-      'Von Churn-Analysen mit großer Retention-Wirkung bis zur Automatisierung manueller Prozesse mit Python und Selenium — ich übersetze Rohdaten in klare Entscheidungen.',
+      'Von einer Steigerung der Kundenbindung um 80 Mio. USD durch fortgeschrittene Churn-Analysen bis hin zur Automatisierung von 60% manueller Arbeitsabläufe für globale Kunden mit Python und Selenium, ich spezialisiere mich darauf, Rohdaten in messbares Wachstum zu verwandeln.',
       'Aktuell in Berlin, mit M.Sc. Data Science: technische Präzision gepaart mit Produktmindset, damit jedes Dashboard und jede Pipeline einen klaren Zweck erfüllt.',
     ],
     education: [
@@ -310,7 +309,7 @@ const de = {
         role: 'Data Analyst',
         date: 'August 2019 — September 2022',
         bullets: [
-          'ETL-Pipelines für >1 Mio. Zeilen mit dbt und PySpark; Orchestrierung mit Airflow und Azure Data Factory.',
+          'ETL-Pipelines für >100 Mio. Zeilen mit dbt und PySpark; Orchestrierung mit Airflow und Azure Data Factory.',
           'Reporting ~40% schneller durch SQL-Optimierung und Datenmodellierung (DAX/MDX) für Power BI und Looker.',
           'Automatisierung mit Python (Selenium), Power Automate und UiPath; ~60% weniger manuelle Arbeit.',
           'Cloud-Workflows auf BigQuery und Snowflake mit Governance und Validierung.',
@@ -326,16 +325,6 @@ const de = {
           'Responsive Frontends mit JavaScript und React; saubere UI-Integration.',
           'Anforderungen in FRDs und technische Spezifikationen übersetzt.',
           'UAT und A/B-Tests zur Validierung neuer Features.',
-        ],
-      },
-      {
-        company: 'Tropical Islands Hospitality GmbH | Holiday Inn Berlin West | Ibis Styles',
-        role: 'Front Office Agent',
-        date: 'Oktober 2024 — März 2026',
-        bullets: [
-          'Hochvolumiger Gästekontakt (>1.000 internationale Gäste/Tag) und Servicequalität.',
-          'Reporting und Audits mit PMS (MEWS, Opera).',
-          'Deutsch im Berufsalltag kontinuierlich vertieft.',
         ],
       },
     ],
@@ -369,6 +358,13 @@ const de = {
         tags: ['AWS S3', 'Databricks', 'Delta Lake', 'dbt', 'Power BI', 'Python'],
         imageAlt: 'Vorschau Gamepulse Analytics',
       },
+      p5: {
+        title: 'PickAPill',
+        description:
+          'PickAPill ist eine lokale Android-App, die Ihnen hilft, mehrere Medikamentenkurse zu verwalten, Dosispläne zu verwalten und Adhärenz vollständig offline zu verfolgen, ohne eine Konto- oder Cloud-Synchronisierung erforderlich ist.',
+        tags: ['React Native', 'TypeScript', 'Zustand', 'MMKV', 'Notifee', 'react-native-svg', 'react-native-paper', 'react-native-vector-icons'],
+        imageAlt: 'Vorschau PickAPill',
+      },
     },
   },
   skills: {
@@ -384,7 +380,7 @@ const de = {
       tools: 'Tools',
     },
     skillLabels: {
-      sql: 'SQL (T-SQL, P-SQL)',
+      sql: 'SQL (T-SQL, P-SQL, MySQL)',
       python: 'Python',
       javascript: 'JavaScript',
       react: 'React',
@@ -396,6 +392,8 @@ const de = {
       statistics: 'Statistik',
       mssql_wh: 'Microsoft SQL Server',
       snowflake: 'Snowflake',
+      databricks: 'Databricks',
+      delta_lake: 'Delta Lake',
       bigquery: 'BigQuery',
       dbt: 'dbt',
       pyspark: 'Apache PySpark',

@@ -7,6 +7,7 @@ import imgP1 from '../assets/projects/imgP1.png'
 import imgP2 from '../assets/projects/imgP2.png'
 import imgP3 from '../assets/projects/imgP3.png'
 import imgP4 from '../assets/projects/imgP4.png'
+import imgP5 from '../assets/projects/imgP5.png'
 
 export const siteMeta = {
   fullName: 'Shashank Prakash',
@@ -53,6 +54,12 @@ export const projects = [
     externalUrl: '',
     image: imgP4,
   },
+  {
+    id: 'p5',
+    githubUrl: 'https://github.com/Shashank1219/Pick-A-Pill',
+    externalUrl: 'https://github.com/Shashank1219/Pick-A-Pill/releases/tag/v2.4.1',
+    image: imgP5,
+  },
 ]
 
 export const skillCategories = {
@@ -82,6 +89,8 @@ export const skillCategories = {
       skills: [
         { key: 'mssql_wh', level: 5 },
         { key: 'snowflake', level: 4 },
+        { key: 'databricks', level: 4 },
+        { key: 'delta_lake', level: 4 },
         { key: 'bigquery', level: 4 },
         { key: 'dbt', level: 3 },
         { key: 'pyspark', level: 3 },
