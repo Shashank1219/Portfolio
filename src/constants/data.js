@@ -8,6 +8,7 @@ import imgP2 from '../assets/projects/imgP2.png'
 import imgP3 from '../assets/projects/imgP3.png'
 import imgP4 from '../assets/projects/imgP4.png'
 import imgP5 from '../assets/projects/imgP5.png'
+import imgP6 from '../assets/projects/imgP6.png'
 
 export const siteMeta = {
   fullName: 'Shashank Prakash',
@@ -59,6 +60,12 @@ export const projects = [
     githubUrl: 'https://github.com/Shashank1219/Pick-A-Pill',
     externalUrl: 'https://github.com/Shashank1219/Pick-A-Pill/releases/tag/v2.4.1',
     image: imgP5,
+  },
+  {
+    id: 'p6',
+    githubUrl: 'https://github.com/Shashank1219/yfinance-ELT',
+    externalUrl: '',
+    image: imgP6,
   },
 ]
 

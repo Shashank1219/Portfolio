@@ -26,3 +26,4 @@ dist-ssr
 *.sw?
 public/favicon.svg
 public/icons.svg
+graphify-out/

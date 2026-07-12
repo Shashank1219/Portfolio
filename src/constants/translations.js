@@ -124,6 +124,13 @@ const en = {
         tags: ['React Native', 'TypeScript', 'Zustand', 'MMKV', 'Notifee', 'react-native-svg', 'react-native-paper', 'react-native-vector-icons'],
         imageAlt: 'PickA-Pill project preview',
       },
+      p6: {
+        title: 'Stock Market ELT',
+        description:
+          'A serverless ELT pipeline that ingests daily OHLCV stock data and moves it through S3, AWS Glue, Snowflake, and dbt into a Streamlit dashboard.',
+        tags: ['AWS Lambda', 'S3', 'AWS Glue', 'PySpark', 'Snowflake', 'dbt', 'Streamlit'],
+        imageAlt: 'Stock Market ELT project preview',
+      },
     },
   },
   skills: {
@@ -364,6 +371,13 @@ const de = {
           'PickAPill ist eine lokale Android-App, die Ihnen hilft, mehrere Medikamentenkurse zu verwalten, Dosispläne zu verwalten und Adhärenz vollständig offline zu verfolgen, ohne eine Konto- oder Cloud-Synchronisierung erforderlich ist.',
         tags: ['React Native', 'TypeScript', 'Zustand', 'MMKV', 'Notifee', 'react-native-svg', 'react-native-paper', 'react-native-vector-icons'],
         imageAlt: 'Vorschau PickAPill',
+      },
+      p6: {
+        title: 'Stock Market ELT',
+        description:
+          'Eine serverlose ELT-Pipeline, die tägliche OHLCV-Aktiendaten erfasst und über S3, AWS Glue, Snowflake und dbt in ein Streamlit-Dashboard überführt.',
+        tags: ['AWS Lambda', 'S3', 'AWS Glue', 'PySpark', 'Snowflake', 'dbt', 'Streamlit'],
+        imageAlt: 'Vorschau Stock Market ELT',
       },
     },
   },
