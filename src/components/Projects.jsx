@@ -110,16 +110,18 @@ export function Projects() {
                     >
                       <BrandGithub className="h-5 w-5" />
                     </a>
-                    <a
-                      href={project.externalUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center rounded-lg border p-2 transition hover:opacity-90"
-                      style={{ borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
-                      aria-label={`${title} — external`}
-                    >
-                      <ExternalLink className="h-5 w-5" aria-hidden />
-                    </a>
+                    {project.externalUrl ? (
+                      <a
+                        href={project.externalUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center rounded-lg border p-2 transition hover:opacity-90"
+                        style={{ borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
+                        aria-label={`${title} — external`}
+                      >
+                        <ExternalLink className="h-5 w-5" aria-hidden />
+                      </a>
+                    ) : null}
                   </div>
                 </div>
               </motion.article>
