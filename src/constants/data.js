@@ -32,22 +32,10 @@ export const socialCopyValues = {
 
 export const projects = [
   {
-    id: 'p1',
-    githubUrl: 'https://github.com/Shashank1219/resume-builder',
-    externalUrl: '',
-    image: imgP1,
-  },
-  {
     id: 'p2',
-    githubUrl: '',
+    githubUrl: 'https://github.com/Shashank1219/agentic-churn-platform',
     externalUrl: '',
     image: imgP2,
-  },
-  {
-    id: 'p3',
-    githubUrl: 'https://github.com/Shashank1219/CMS',
-    externalUrl: '',
-    image: imgP3,
   },
   {
     id: 'p4',
@@ -56,16 +44,28 @@ export const projects = [
     image: imgP4,
   },
   {
+    id: 'p6',
+    githubUrl: 'https://github.com/Shashank1219/yfinance-ELT',
+    externalUrl: '',
+    image: imgP6,
+  },
+  {
     id: 'p5',
     githubUrl: 'https://github.com/Shashank1219/Pick-A-Pill',
     externalUrl: 'https://github.com/Shashank1219/Pick-A-Pill/releases/tag/v2.4.1',
     image: imgP5,
   },
   {
-    id: 'p6',
-    githubUrl: 'https://github.com/Shashank1219/yfinance-ELT',
+    id: 'p1',
+    githubUrl: 'https://github.com/Shashank1219/resume-builder',
     externalUrl: '',
-    image: imgP6,
+    image: imgP1,
+  },
+  {
+    id: 'p3',
+    githubUrl: 'https://github.com/Shashank1219/CMS',
+    externalUrl: '',
+    image: imgP3,
   },
 ]
 
@@ -134,7 +134,7 @@ export const skillCategories = {
 export const languages = [
   { key: 'english', level: 5 },
   { key: 'kannada', level: 5 },
-  { key: 'hindi', level: 5 },
+  { key: 'hindi', level: 4 },
   { key: 'german', level: 3 },
 ]
 

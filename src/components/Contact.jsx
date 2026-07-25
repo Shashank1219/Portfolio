@@ -1,14 +1,15 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import { Copy, Mail } from 'lucide-react'
 import toast from 'react-hot-toast'
-import { siteMeta, social, socialCopyValues } from '../constants/data'
+import { social, socialCopyValues } from '../constants/data'
 import { BrandGithub, BrandLinkedin } from './BrandIcons'
 import emailjs from '@emailjs/browser'
 import { ParallaxSection } from './ParallaxSection'
 import { useI18n } from '../hooks/useI18n'
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const COPY_POPOVER_MS = 2000
 
 export function Contact() {
   const { t } = useI18n()
@@ -16,6 +17,14 @@ export function Contact() {
   const [touched, setTouched] = useState({})
   const [submitted, setSubmitted] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [copyFeedback, setCopyFeedback] = useState(null)
+  const copyHideTimerRef = useRef(null)
+
+  useEffect(() => {
+    return () => {
+      if (copyHideTimerRef.current) clearTimeout(copyHideTimerRef.current)
+    }
+  }, [])
 
   const errors = useMemo(() => {
     const next = {}
@@ -64,13 +73,15 @@ export function Contact() {
     }
   }
 
-  async function copyText(value) {
+  async function copyText(rowId, value) {
     try {
       await navigator.clipboard.writeText(value)
-      toast.success(t('toast.copied'))
+      setCopyFeedback({ id: rowId, type: 'success' })
     } catch {
-      toast.error(t('toast.copyFailed'))
+      setCopyFeedback({ id: rowId, type: 'error' })
     }
+    if (copyHideTimerRef.current) clearTimeout(copyHideTimerRef.current)
+    copyHideTimerRef.current = setTimeout(() => setCopyFeedback(null), COPY_POPOVER_MS)
   }
 
   const rows = [
@@ -229,7 +240,7 @@ export function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-50px' }}
             transition={{ duration: 0.45, delay: 0.06 }}
-            className="flex flex-col gap-6 rounded-2xl border p-6 backdrop-blur-md sm:p-8"
+            className="flex flex-col gap-6 overflow-visible rounded-2xl border p-6 backdrop-blur-md sm:p-8"
             style={{
               borderColor: 'var(--color-border)',
               backgroundColor: 'var(--color-surface-elevated)',
@@ -257,7 +268,7 @@ export function Contact() {
                 return (
                   <li
                     key={row.id}
-                    className="flex items-center gap-3 rounded-xl border px-3 py-3"
+                    className="relative flex items-center gap-3 overflow-visible rounded-xl border px-3 py-3"
                     style={{ borderColor: 'var(--color-border)', backgroundColor: 'var(--color-surface)' }}
                   >
                     <a
@@ -276,15 +287,40 @@ export function Contact() {
                         <div className="truncate text-sm">{row.display}</div>
                       </div>
                     </a>
-                    <button
-                      type="button"
-                      onClick={() => copyText(row.copyValue)}
-                      className="inline-flex shrink-0 items-center justify-center rounded-lg border p-2 transition hover:opacity-90"
-                      style={{ borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
-                      aria-label={`${t('contact.copyLink')}: ${row.label}`}
-                    >
-                      <Copy className="h-5 w-5" aria-hidden />
-                    </button>
+                    <div className="relative shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => copyText(row.id, row.copyValue)}
+                        className="inline-flex items-center justify-center rounded-lg border p-2 transition hover:opacity-90"
+                        style={{ borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
+                        aria-label={`${t('contact.copyLink')}: ${row.label}`}
+                        aria-describedby={copyFeedback?.id === row.id ? `copy-popover-${row.id}` : undefined}
+                      >
+                        <Copy className="h-5 w-5" aria-hidden />
+                      </button>
+                      {copyFeedback?.id === row.id ? (
+                        <div
+                          id={`copy-popover-${row.id}`}
+                          role="status"
+                          className="absolute left-full top-1/2 z-20 ml-2 -translate-y-1/2 whitespace-nowrap rounded-md border px-2.5 py-1.5 text-xs font-medium shadow-lg"
+                          style={{
+                            borderColor: 'var(--color-border)',
+                            backgroundColor: 'var(--color-surface-elevated)',
+                            color:
+                              copyFeedback.type === 'success'
+                                ? 'var(--color-success)'
+                                : 'var(--color-danger)',
+                          }}
+                        >
+                          {copyFeedback.type === 'success' ? t('toast.copied') : t('toast.copyFailed')}
+                          <span
+                            className="absolute right-full top-1/2 -translate-y-1/2 border-y-[6px] border-r-[6px] border-y-transparent"
+                            style={{ borderRightColor: 'var(--color-surface-elevated)' }}
+                            aria-hidden
+                          />
+                        </div>
+                      ) : null}
+                    </div>
                   </li>
                 )
               })}

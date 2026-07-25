@@ -20,7 +20,7 @@ const en = {
   hero: {
     headline: 'Shashank Prakash',
     summary:
-      'Data Analyst & Engineer | Specialist in SQL, Python, Snowflake, AWS, & RPA | M.Sc. Data Science',
+      'Data & Analytics Engineer specializing in Databricks, Snowflake, and scalable data platforms',
     titleLine: 'Data Analyst | Data Engineer | Analytics Engineer',
     ctaContact: 'Get in touch',
     ctaProjects: 'View projects',
@@ -30,7 +30,7 @@ const en = {
     title: 'About',
     bio: [
       "I am a Data & Analytics professional with over three years of experience bridging the gap between complex engineering and actionable business strategy. My expertise lies in architecting scalable ETL pipelines and high-performance BI solutions using tools like SQL, dbt, Snowflake, and Power BI.",
-      'From driving an $80M retention increase through advanced Churn Analysis to helping global clients automate 60% of their manual workflows via Python and Selenium, I specialize in turning raw data into measurable growth.',
+      'From driving an $20M retention increase through advanced Churn Analysis to helping global clients automate 60% of their manual workflows via Python and Selenium, I specialize in turning raw data into measurable growth.',
       "Currently based in Berlin, holding a Master's in Data Science, I combine technical rigor with a product-driven mindset ensuring that every dashboard and pipeline I build serves a clear, real-world purpose.",
     ],
     education: [
@@ -98,11 +98,11 @@ const en = {
         imageAlt: 'Resume Builder project preview',
       },
       p2: {
-        title: 'Churn Analysis',
+        title: 'Agentic Churn Platform',
         description:
-          'Churn Analysis is a tool that helps you analyze your churn data and predict churn, while allowing you to question the data and the model.',
-        tags: ['Python', 'Pandas', 'Scikit-learn', 'Matplotlib', 'Seaborn', 'React'],
-        imageAlt: 'Churn Analysis project preview',
+          'A full-stack, leakage-free churn prediction platform that turns raw e-commerce transactions into explainable risk scores and agent-generated, schema-validated retention offers',
+        tags: ['Python', 'Scikit-learn', 'XGBoost', 'SHAP', 'Streamlit', 'AWS', 'Snowflake', 'dbt', 'FastAPI'],
+        imageAlt: 'Agentic Churn Platform project preview',
       },
       p3: {
         title: 'CMS (Content Management System) for Boutique',
@@ -269,7 +269,7 @@ const de = {
   hero: {
     headline: 'Shashank Prakash',
     summary:
-      'Datenanalyst & Engineer | Schwerpunkte SQL, Python, Snowflake, AWS & RPA | M.Sc. Data Science',
+      'Daten- und Analyseingenieur mit Spezialisierung auf Databricks, Snowflake und skalierbare Datenplattformen',
     titleLine: 'Data Analyst | Data Engineer | Analytics Engineer',
     ctaContact: 'Kontakt aufnehmen',
     ctaProjects: 'Projekte ansehen',
@@ -279,7 +279,7 @@ const de = {
     title: 'Über mich',
     bio: [
       'Ich bin ein Data-&-Analytics-Profi mit über drei Jahren Erfahrung zwischen komplexer Datenarchitektur und messbarer Business-Wirkung. Mein Fokus: skalierbare ETL-Pipelines und leistungsstarke BI-Lösungen mit SQL, dbt, Snowflake und Power BI.',
-      'Von einer Steigerung der Kundenbindung um 80 Mio. USD durch fortgeschrittene Churn-Analysen bis hin zur Automatisierung von 60% manueller Arbeitsabläufe für globale Kunden mit Python und Selenium, ich spezialisiere mich darauf, Rohdaten in messbares Wachstum zu verwandeln.',
+      'Von einer Steigerung der Kundenbindung um 20 Mio. USD durch fortgeschrittene Churn-Analysen bis hin zur Automatisierung von 60% manueller Arbeitsabläufe für globale Kunden mit Python und Selenium, ich spezialisiere mich darauf, Rohdaten in messbares Wachstum zu verwandeln.',
       'Aktuell in Berlin, mit M.Sc. Data Science: technische Präzision gepaart mit Produktmindset, damit jedes Dashboard und jede Pipeline einen klaren Zweck erfüllt.',
     ],
     education: [
@@ -347,10 +347,11 @@ const de = {
         imageAlt: 'Vorschau Resume Builder',
       },
       p2: {
-        title: 'Churn Analysen',
-        description: 'Churn-Analyse ist ein Werkzeug, das Ihnen hilft, Ihre Churn-Daten zu analysieren und Churn vorherzusagen, während es Ihnen ermöglicht, die Daten und das Modell zu hinterfragen.',
-        tags: ['Python', 'Pandas', 'Scikit-learn', 'Matplotlib', 'Seaborn', 'React'],
-        imageAlt: 'Vorschau Churn Analysen',
+        title: 'Agentic Churn Platform',
+        description:
+          'Eine Full-Stack-Churn-Prediction-Plattform ohne Data Leakage, die Rohdaten aus E-Commerce-Transaktionen in erklärbare Risiko-Scores und von Agenten generierte, schema-validierte Retentionsangebote überführt',
+        tags: ['Python', 'Scikit-learn', 'XGBoost', 'SHAP', 'Streamlit', 'AWS', 'Snowflake', 'dbt', 'FastAPI'],
+        imageAlt: 'Vorschau Agentic Churn Platform',
       },
       p3: {
         title: 'CMS (Content-Management-System) für Boutique',
